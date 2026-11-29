@@ -11,6 +11,10 @@ catalog:
   vite-plus: ^1.4.0
   vitest: ^5.0.5
 
+peerDependencyRules:
+  allowedVersions:
+    vite: '1.8.0'
+
 allowBuilds:
   protobufjs: true
 
