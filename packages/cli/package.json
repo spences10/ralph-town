@@ -36,7 +36,7 @@
 		"test:watch": "vp test watch"
 	},
 	"dependencies": {
-		"@daytona/sdk": "0.234.0",
+		"@daytona/sdk": "0.234.2",
 		"citty": "^0.2.0"
 	},
 	"engines": {
