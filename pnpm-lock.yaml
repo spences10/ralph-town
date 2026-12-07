@@ -207,8 +207,8 @@ importers:
   packages/cli:
     dependencies:
       '@daytona/sdk':
-        specifier: 0.234.3
-        version: 0.234.3(debug@4.4.3)
+        specifier: 0.238.0
+        version: 0.238.0(debug@4.4.3)
       citty:
         specifier: ^0.2.0
         version: 0.2.2
@@ -398,17 +398,17 @@ packages:
     resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@daytona/analytics-api-client@0.234.3':
-    resolution: {integrity: sha512-gxS9sfhzmZyb9sCystEDfKA0AuzSpbdq1F4IZ9vqQ66pArMbrrK7PGikcAqYvPCVVUeCy3gu9bFwrP+KX7VoOw==}
+  '@daytona/analytics-api-client@0.238.0':
+    resolution: {integrity: sha512-B2MGUSB81i8HMUrNJkGWcQfdBHdMSFZUZo7K1/kJ1Y3CGYiPYHWW74Xvnzr6uaCTt1EUPTE7pRuoZu50hrLIgA==}
 
-  '@daytona/api-client@0.234.3':
-    resolution: {integrity: sha512-+D2Us3kBMCTnbzP1Ra3bbwL6nazP+abIyh8r4R5SHa4LDVTN9oZOE0G99JvvtmviHshBofwhfl85QYAO7vCl2w==}
+  '@daytona/api-client@0.238.0':
+    resolution: {integrity: sha512-m3gS8jAcsgI+FIeIqyD7cYRNH0ZkWtoSZrHy6Ut/UVBgwnXi4e1Ng2yCsszGBEZGxGHTJc+cHSm5QFv2inY01Q==}
 
-  '@daytona/sdk@0.234.3':
-    resolution: {integrity: sha512-EURC43/dIPOGgzYKiPdBQCOL0uHfn6QZNOJFi/31IrD/e1ElEX2mwNvKTXspvWxfMXsUVbNcX99I7WjZShXbMw==}
+  '@daytona/sdk@0.238.0':
+    resolution: {integrity: sha512-l4YWJOHQ5hRR4y4WgbXQeQzkHWPYasK7AjQ3sLo2HuLfzZMScAU9rKMuSy5SoqMZFfyqbBTillxJNccrbu8WAw==}
 
-  '@daytona/toolbox-api-client@0.234.3':
-    resolution: {integrity: sha512-OrP2BGpe96BgWGjdBmfHPcJE+8Mknl90Av5qLzd0gkK52frQzOIzrzadyFDt/W59kMV2+kxMRi3vxm4RocsCPw==}
+  '@daytona/toolbox-api-client@0.238.0':
+    resolution: {integrity: sha512-K83WwjmuNDzIj4PPUWlDy9k6TZSfwgOEr5Kv4QoOVMiCp8z0ItzeFJyOINOSZ8YXxo8y+gVnUnteVxGZB8Vpeg==}
 
   '@earendil-works/pi-codemode@1.8.0':
     resolution: {integrity: sha512-J7r96VwJZQfVwhLBGh/1aKbBVLsXluwM7ae/3Bx0FYOATq/dzydPcUGa8Fcev5Ew3foquddudSCGAWAQZkw6JA==}
@@ -2572,27 +2572,27 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@daytona/analytics-api-client@0.234.3(debug@4.4.3)':
+  '@daytona/analytics-api-client@0.238.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@daytona/api-client@0.234.3(debug@4.4.3)':
+  '@daytona/api-client@0.238.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@daytona/sdk@0.234.3(debug@4.4.3)':
+  '@daytona/sdk@0.238.0(debug@4.4.3)':
     dependencies:
       '@aws-sdk/client-s3': 3.1178.0
       '@aws-sdk/lib-storage': 3.1178.0(@aws-sdk/client-s3@3.1178.0)
-      '@daytona/analytics-api-client': 0.234.3(debug@4.4.3)
-      '@daytona/api-client': 0.234.3(debug@4.4.3)
-      '@daytona/toolbox-api-client': 0.234.3(debug@4.4.3)
+      '@daytona/analytics-api-client': 0.238.0(debug@4.4.3)
+      '@daytona/api-client': 0.238.0(debug@4.4.3)
+      '@daytona/toolbox-api-client': 0.238.0(debug@4.4.3)
       '@iarna/toml': 2.2.5
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/exporter-trace-otlp-http': 0.301.2(@opentelemetry/api@1.10.0)
@@ -2620,7 +2620,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@daytona/toolbox-api-client@0.234.3(debug@4.4.3)':
+  '@daytona/toolbox-api-client@0.238.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
