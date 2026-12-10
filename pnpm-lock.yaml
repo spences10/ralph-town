@@ -207,8 +207,8 @@ importers:
   packages/cli:
     dependencies:
       '@daytona/sdk':
-        specifier: 0.238.0
-        version: 0.238.0(debug@4.4.3)
+        specifier: 0.240.0
+        version: 0.240.0(debug@4.4.3)
       citty:
         specifier: ^0.2.0
         version: 0.2.2
@@ -398,17 +398,17 @@ packages:
     resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@daytona/analytics-api-client@0.238.0':
-    resolution: {integrity: sha512-B2MGUSB81i8HMUrNJkGWcQfdBHdMSFZUZo7K1/kJ1Y3CGYiPYHWW74Xvnzr6uaCTt1EUPTE7pRuoZu50hrLIgA==}
+  '@daytona/analytics-api-client@0.240.0':
+    resolution: {integrity: sha512-lezG7g2iGMVkPDJcyHT8gjDsnbAfe8Zksb20IZ4hM0ZMFWmErkbYxrgwtKfVgWxsqAnHpysUEUE2uKdRzHsj8w==}
 
-  '@daytona/api-client@0.238.0':
-    resolution: {integrity: sha512-m3gS8jAcsgI+FIeIqyD7cYRNH0ZkWtoSZrHy6Ut/UVBgwnXi4e1Ng2yCsszGBEZGxGHTJc+cHSm5QFv2inY01Q==}
+  '@daytona/api-client@0.240.0':
+    resolution: {integrity: sha512-rugrW7pCCZLMThIQ2v2FKtNNrINi/sKhnyNLUv2baHc7bf85YmbK71wXdb1WrYRJeiQaI8Ll7Q24cXzMOwz3Sg==}
 
-  '@daytona/sdk@0.238.0':
-    resolution: {integrity: sha512-l4YWJOHQ5hRR4y4WgbXQeQzkHWPYasK7AjQ3sLo2HuLfzZMScAU9rKMuSy5SoqMZFfyqbBTillxJNccrbu8WAw==}
+  '@daytona/sdk@0.240.0':
+    resolution: {integrity: sha512-vzEAkw+8oLFhro95tDeJHtWl3hW8GKr2e48wltjBLMBIarnWDRAWx99lHT4v3oWQK4xz2G3qYsutTosWsixIog==}
 
-  '@daytona/toolbox-api-client@0.238.0':
-    resolution: {integrity: sha512-K83WwjmuNDzIj4PPUWlDy9k6TZSfwgOEr5Kv4QoOVMiCp8z0ItzeFJyOINOSZ8YXxo8y+gVnUnteVxGZB8Vpeg==}
+  '@daytona/toolbox-api-client@0.240.0':
+    resolution: {integrity: sha512-iHq1QlLZ3dtG0Je5dUfxdfF8/ytIsjm/VphNoY/4DnrivvZt2uAhnOoVrWkyEH5M+sFwQoUyn6EjJ7eMLECTfg==}
 
   '@earendil-works/pi-codemode@1.8.0':
     resolution: {integrity: sha512-J7r96VwJZQfVwhLBGh/1aKbBVLsXluwM7ae/3Bx0FYOATq/dzydPcUGa8Fcev5Ew3foquddudSCGAWAQZkw6JA==}
@@ -2232,6 +2232,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   xmlhttprequest-ssl@2.1.2:
     resolution: {integrity: sha512-TEU+nJVUUnA4CYJFLvK5X9AOeH4KvDvhIfm0vV1GaQRtchnG0hgK5p8hw/xjv8cunWYCsiPCSDzObPyhEwq3KQ==}
     engines: {node: '>=0.4.0'}
@@ -2572,27 +2584,27 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@daytona/analytics-api-client@0.238.0(debug@4.4.3)':
+  '@daytona/analytics-api-client@0.240.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@daytona/api-client@0.238.0(debug@4.4.3)':
+  '@daytona/api-client@0.240.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@daytona/sdk@0.238.0(debug@4.4.3)':
+  '@daytona/sdk@0.240.0(debug@4.4.3)':
     dependencies:
       '@aws-sdk/client-s3': 3.1178.0
       '@aws-sdk/lib-storage': 3.1178.0(@aws-sdk/client-s3@3.1178.0)
-      '@daytona/analytics-api-client': 0.238.0(debug@4.4.3)
-      '@daytona/api-client': 0.238.0(debug@4.4.3)
-      '@daytona/toolbox-api-client': 0.238.0(debug@4.4.3)
+      '@daytona/analytics-api-client': 0.240.0(debug@4.4.3)
+      '@daytona/api-client': 0.240.0(debug@4.4.3)
+      '@daytona/toolbox-api-client': 0.240.0(debug@4.4.3)
       '@iarna/toml': 2.2.5
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/exporter-trace-otlp-http': 0.301.2(@opentelemetry/api@1.10.0)
@@ -2606,21 +2618,21 @@ snapshots:
       busboy: 1.6.0
       expand-tilde: 2.0.2
       form-data: 4.0.6
-      isomorphic-ws: 5.0.0(ws@8.23.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       pathe: 2.0.3
       shell-quote: 1.12.0
       socket.io-client: 4.8.4
       tar: 7.5.24
       tinyglobby: 0.2.17
       tslib: 2.8.1
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - debug
       - supports-color
       - utf-8-validate
 
-  '@daytona/toolbox-api-client@0.238.0(debug@4.4.3)':
+  '@daytona/toolbox-api-client@0.240.0(debug@4.4.3)':
     dependencies:
       axios: 1.21.1(debug@4.4.3)
     transitivePeerDependencies:
@@ -3671,9 +3683,9 @@ snapshots:
 
   is-fullwidth-code-point@3.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.23.0):
+  isomorphic-ws@5.0.0(ws@8.23.1):
     dependencies:
-      ws: 8.23.0
+      ws: 8.23.1
 
   jju@1.4.0: {}
 
@@ -4175,6 +4187,8 @@ snapshots:
   ws@8.21.0: {}
 
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   xmlhttprequest-ssl@2.1.2: {}
 
