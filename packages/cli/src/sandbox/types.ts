@@ -3,7 +3,7 @@
  * Type definitions for Daytona sandbox operations
  */
 
-import type { Image } from '@daytona/sdk';
+import type { Image } from '@daytona/sdk/v0';
 
 /**
  * Options for creating a sandbox

@@ -3,7 +3,7 @@
  * Creates Daytona client with proper error handling for missing credentials
  */
 
-import { Daytona } from '@daytona/sdk';
+import { Daytona, type DaytonaV0Client } from '@daytona/sdk';
 
 /** Environment variable name for API key */
 const API_KEY_ENV_VAR = 'DAYTONA_API_KEY';
@@ -32,14 +32,14 @@ export class MissingApiKeyError extends Error {
  * @throws MissingApiKeyError if DAYTONA_API_KEY is not set
  * @returns Daytona client instance
  */
-export function create_daytona_client(): Daytona {
+export function create_daytona_client(): DaytonaV0Client {
 	const api_key = process.env[API_KEY_ENV_VAR];
 
 	if (!api_key) {
 		throw new MissingApiKeyError();
 	}
 
-	return new Daytona();
+	return new Daytona().v0;
 }
 
 /**

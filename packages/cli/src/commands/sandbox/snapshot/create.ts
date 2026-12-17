@@ -3,7 +3,8 @@
  * Create the ralph-town-dev snapshot with Node.js, pnpm, and common CLI tooling pre-installed
  */
 
-import { Daytona, Image } from '@daytona/sdk';
+import { Daytona } from '@daytona/sdk';
+import { Image } from '@daytona/sdk/v0';
 import { defineCommand } from 'citty';
 
 const DEFAULT_SNAPSHOT_NAME = 'ralph-town-dev';
@@ -35,7 +36,7 @@ export default defineCommand({
 			console.log(`Creating snapshot: ${snapshot_name}\n`);
 		}
 
-		const daytona = new Daytona();
+		const daytona = new Daytona().v0;
 
 		// Check if snapshot already exists
 		try {

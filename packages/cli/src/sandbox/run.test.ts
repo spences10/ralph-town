@@ -1,4 +1,4 @@
-import { DaytonaProcessExecutionTimeoutError } from '@daytona/sdk';
+import { DaytonaProcessExecutionTimeoutError } from '@daytona/sdk/v0';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { run_sandbox } from './run.js';
 

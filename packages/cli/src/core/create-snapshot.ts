@@ -5,7 +5,8 @@
  * Usage: ralph-town sandbox snapshot create --force
  */
 
-import { Daytona, Image } from '@daytona/sdk';
+import { Daytona } from '@daytona/sdk';
+import { Image } from '@daytona/sdk/v0';
 
 const SNAPSHOT_NAME = 'ralph-town-dev';
 
@@ -13,7 +14,7 @@ async function create_snapshot(): Promise<void> {
 	const force = process.argv.includes('--force');
 	console.log(`Creating snapshot: ${SNAPSHOT_NAME}\n`);
 
-	const daytona = new Daytona();
+	const daytona = new Daytona().v0;
 
 	// Check if snapshot already exists
 	try {

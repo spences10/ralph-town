@@ -2,7 +2,7 @@
  * Shared host-side operations for the CLI and MCP server.
  * This entry point has no CLI startup or process-output side effects.
  */
-import type { Sandbox as DaytonaSandbox } from '@daytona/sdk';
+import type { Sandbox as DaytonaSandbox } from '@daytona/sdk/v0';
 import { create_daytona_client } from './sandbox/client.js';
 import { wrap_sdk_call } from './sandbox/errors.js';
 

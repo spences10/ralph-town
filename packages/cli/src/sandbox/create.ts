@@ -1,4 +1,4 @@
-import { DaytonaTimeoutError, Image } from '@daytona/sdk';
+import { DaytonaTimeoutError, Image } from '@daytona/sdk/v0';
 import { create_daytona_client } from './client.js';
 import { Sandbox } from './sandbox.js';
 import type { CreateSandboxOptions } from './types.js';

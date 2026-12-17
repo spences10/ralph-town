@@ -1,4 +1,4 @@
-import { DaytonaTimeoutError } from '@daytona/sdk';
+import { DaytonaTimeoutError } from '@daytona/sdk/v0';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { create_sandbox } from './create.js';
 

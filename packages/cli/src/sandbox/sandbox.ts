@@ -3,7 +3,7 @@
  * Wraps a Daytona sandbox with convenient methods
  */
 
-import type { Sandbox as DaytonaSandbox } from '@daytona/sdk';
+import type { Sandbox as DaytonaSandbox } from '@daytona/sdk/v0';
 import type { ExecuteResult, ISandbox, SshAccess } from './types.js';
 
 /** Default SSH access expiration in minutes */

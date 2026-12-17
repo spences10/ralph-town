@@ -71,7 +71,7 @@ export default defineCommand({
 			console.log(`Preflight check for snapshot: ${snapshot_name}\n`);
 		}
 
-		const daytona = new Daytona();
+		const daytona = new Daytona().v0;
 		let sandbox_id: string | null = null;
 
 		try {

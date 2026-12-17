@@ -1,4 +1,4 @@
-import { DaytonaProcessExecutionTimeoutError } from '@daytona/sdk';
+import { DaytonaProcessExecutionTimeoutError } from '@daytona/sdk/v0';
 import { dirname } from 'node:path';
 import { shell_escape } from '../core/utils.js';
 import { create_sandbox } from './create.js';
