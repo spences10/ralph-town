@@ -207,8 +207,8 @@ importers:
   packages/cli:
     dependencies:
       '@daytona/sdk':
-        specifier: 2.16.0
-        version: 2.16.0(debug@4.4.3)
+        specifier: 2.17.0
+        version: 2.17.0(debug@4.4.3)
       citty:
         specifier: ^0.2.0
         version: 0.2.2
@@ -404,8 +404,8 @@ packages:
   '@daytona/api-client@0.242.0':
     resolution: {integrity: sha512-WA7zajV8KSC2lLxUuFzTXCwQZpHS5qQwfMaHiz4Bc1buH6VPiY74lduwmuDGQAv5jkUSA+xR1m2aKGpjPRqAoA==}
 
-  '@daytona/sdk@2.16.0':
-    resolution: {integrity: sha512-3RhdDsRj57etakCiYRfeHeHMHiKecRF5qAnpWIVBBEmApVGFPOKV/eOArw0cJM8ZUZmwuvPtmhJYUwj29zXOwg==}
+  '@daytona/sdk@2.17.0':
+    resolution: {integrity: sha512-1r8NcnGF3ECjHtqZfdDD0wSV6pb3kRLAw7M2/YZCkqbkl+K2NNpSI4K/ogxuv+6n1ZRlf294dlDfDPIOROSaYw==}
     engines: {node: '>=22.15.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.10.0
@@ -2598,7 +2598,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@daytona/sdk@2.16.0(debug@4.4.3)':
+  '@daytona/sdk@2.17.0(debug@4.4.3)':
     dependencies:
       '@aws-sdk/client-s3': 3.1178.0
       '@aws-sdk/lib-storage': 3.1178.0(@aws-sdk/client-s3@3.1178.0)
