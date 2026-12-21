@@ -13,7 +13,7 @@ catalog:
 
 peerDependencyRules:
   allowedVersions:
-    vite: '1.11.0'
+    vite: '1.11.1'
 
 allowBuilds:
   protobufjs: true
