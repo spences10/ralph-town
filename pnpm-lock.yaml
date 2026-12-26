@@ -216,8 +216,8 @@ importers:
   packages/mcp-ralph-town:
     dependencies:
       '@earendil-works/pi-codemode':
-        specifier: 1.10.0
-        version: 1.10.0
+        specifier: 1.11.0
+        version: 1.11.0
       '@tmcp/adapter-valibot':
         specifier: ^0.1.5
         version: 0.1.7(tmcp@1.20.1(typescript@7.1.2))(valibot@1.6.0(typescript@7.1.2))
@@ -416,8 +416,8 @@ packages:
   '@daytona/toolbox-api-client@0.244.0':
     resolution: {integrity: sha512-GgIFrJSVVbcGh+VtkY64oBynAv9FuYyT62N0+zJGIBaAJSXxnWILE0AegTWoK+sD554Q3yfcOIwrVaspuKzRaQ==}
 
-  '@earendil-works/pi-codemode@1.10.0':
-    resolution: {integrity: sha512-IRnv8LrzH/6W7Eb84MZpOMZiMazBX6BrOvOeOGOoFVF09Aan7nAvv4RuFJ68PB33Jpt+GeZsdWKLqdA0ymXXBA==}
+  '@earendil-works/pi-codemode@1.11.0':
+    resolution: {integrity: sha512-Kt34Hc8aobrXYfbzjKFXrZB4BznAsubtfE3/aSFb0jkhALpQ40cNqWtEIpYRhDf4x7ImmRYiyJNpevbmMBglCA==}
     engines: {node: '>=22.19.0'}
 
   '@emnapi/core@1.10.0':
@@ -2640,7 +2640,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@earendil-works/pi-codemode@1.10.0':
+  '@earendil-works/pi-codemode@1.11.0':
     dependencies:
       quickjs-wasi: 3.6.2
 
